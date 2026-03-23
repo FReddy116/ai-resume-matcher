@@ -1,0 +1,3 @@
+We are looking for a Backend Engineer with experience in microservices architecture.
+Required skills include Java, Spring Boot, REST APIs, and experience building scalable backend services.
+Knowledge of cloud platforms like AWS and container technologies such as Docker is a plus.

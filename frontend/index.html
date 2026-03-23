@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Resume Matcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Resume Matcher</h1>
+
+        <!-- Job Description -->
+        <div class="card">
+            <h2>Job Description</h2>
+            <textarea id="jobDescription" placeholder="Paste job description here..."></textarea>
+        </div>
+
+        <!-- Resume Upload -->
+        <div class="card">
+            <h2>Upload Resumes (PDF)</h2>
+            <input type="file" id="resumes" multiple accept=".pdf">
+        </div>
+
+        <!-- Button -->
+        <button onclick="matchResumes()">Match Resumes</button>
+
+        <!-- Loader -->
+        <div id="loading" class="hidden">Processing...</div>
+
+        <!-- Results -->
+        <div id="results"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
